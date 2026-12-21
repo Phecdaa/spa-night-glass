@@ -1,0 +1,14 @@
+# Backups & local runtime state
+backups/
+spa-glass-settings.json
+spa-glass-settings.json.tmp
+*.spa-tmp
+*.bak
+
+# OS metadata & editors
+Thumbs.db
+Desktop.ini
+.DS_Store
+.vscode/
+*.log
+node_modules/

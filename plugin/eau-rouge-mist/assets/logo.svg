@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1B664B"/>
+      <stop offset="100%" stop-color="#0E2E23"/>
+    </linearGradient>
+    <linearGradient id="brass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ECCD8A"/>
+      <stop offset="50%" stop-color="#D4AF6A"/>
+      <stop offset="100%" stop-color="#A9823C"/>
+    </linearGradient>
+    <linearGradient id="mist" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F5F2EA" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#F5F2EA" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <!-- Rounded emblem with ~10% empty margin -->
+  <rect x="13" y="13" width="102" height="102" rx="24" fill="url(#bg)" stroke="url(#brass)" stroke-width="3.5"/>
+  <!-- Soft horizon mist wash -->
+  <path d="M16 44 Q42 30 68 42 T112 38 L112 72 Q82 60 52 70 T16 64 Z" fill="url(#mist)"/>
+  <!-- Rolling Ardennes pine ridges -->
+  <path d="M15 78 Q34 58 58 68 T113 56 L113 94 Q113 113 94 113 L34 113 Q15 113 15 94 Z" fill="#0B221B" opacity="0.62"/>
+  <path d="M15 86 Q44 68 74 78 T113 70 L113 94 Q113 113 94 113 L34 113 Q15 113 15 94 Z" fill="#091B15" opacity="0.72"/>
+  <!-- Sweeping Eau Rouge S-curve ribbon -->
+  <path d="M24 94 C44 94, 46 66, 62 56 C76 47, 86 48, 102 36" fill="none" stroke="#F5F2EA" stroke-width="9" stroke-linecap="round" opacity="0.92"/>
+  <path d="M24 94 C44 94, 46 66, 62 56 C76 47, 86 48, 102 36" fill="none" stroke="#165B43" stroke-width="4.2" stroke-linecap="round"/>
+  <!-- Champagne brass racing line highlight -->
+  <path d="M24 94 C44 94, 46 66, 62 56 C76 47, 86 48, 102 36" fill="none" stroke="url(#brass)" stroke-width="1.8" stroke-dasharray="6 5" stroke-linecap="round"/>
+  <!-- Subtle warm lamp dot at apex -->
+  <circle cx="94" cy="39" r="6" fill="#D4AF6A" opacity="0.28"/>
+  <circle cx="94" cy="39" r="2.6" fill="#F2D79A"/>
+  <!-- Inner fine brass hairline frame -->
+  <rect x="19" y="19" width="90" height="90" rx="19" fill="none" stroke="#D4AF6A" stroke-opacity="0.28" stroke-width="1"/>
+</svg>
